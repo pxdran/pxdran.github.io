@@ -1,0 +1,837 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="icon/bloodmoon.jpg" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Portfolio</title>
+    <!--    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        background-color: black;
+        color: white;
+      }
+
+      /*NAVIGATION*/
+      .parent-navigation-container {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        background-color: black;
+        border-bottom: 1px solid red;
+      }
+
+      .navigation-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        font-family: Arial, Helvetica, sans-serif;
+        padding: 0px 30px;
+      }
+
+      .navigation-H2 {
+        color: red;
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+      }
+
+      nav a {
+        display: flex;
+        justify-content: space-between;
+        text-decoration: none;
+        color: white;
+        padding: 3px 0px;
+      }
+
+      nav a:hover {
+        color: red;
+        border-bottom: 2px solid red;
+      }
+
+      /*MAIN CONTENT*/
+      #mainContainer {
+        margin: 70px 0px;
+        padding: 0px 0px 10px 0px;
+        background-image: url(icon/the-compiler.png);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+        color: white;
+      }
+
+      .mainProfile-container {
+        margin: 20px 80px;
+      }
+
+      /*MAIN PROFILE*/
+      #mainProfile {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(1, 1fr);
+        place-content: center;
+        background-color: rgb(132, 129, 129);
+        color: white;
+        border-radius: 0px 0px 10px 10px;
+        margin-top: 70px;
+      }
+
+      .profile-img-container {
+        display: flex;
+        justify-content: flex-end;
+        margin: 10px;
+      }
+
+      .profile-info-container {
+        margin: 10px;
+      }
+
+      .profile-H1 {
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bolder;
+        color: red;
+      }
+
+      .profile-img {
+        box-shadow: 3px 3px 5px red;
+        border: 2px solid black;
+        border-radius: 5px;
+      }
+
+      .location-container,
+      .course-container,
+      .mail-container {
+        display: flex;
+        align-items: center;
+        font-weight: bold;
+        font-family: monospace;
+        color: black;
+      }
+
+      .profile-all-img {
+        display: flex;
+        align-items: center;
+        padding: 0px 10px 0px 0px;
+      }
+
+      /*ABOUT*/
+      #About-container {
+        backdrop-filter: blur(30px);
+      }
+      .about-h2 {
+        color: red;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      #aboutP {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 13px;
+      }
+
+      .highlights {
+        color: red;
+        font-weight: bold;
+        font-size: 15px;
+      }
+
+      /*SKILLS*/
+      #Skills-container {
+        backdrop-filter: blur(3px);
+        scroll-margin-top: 100px;
+        margin-top: 90px;
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .skills-h2 {
+        color: red;
+      }
+
+      .skills-tools-parent-container {
+        margin: 70px 10px;
+        text-align: center;
+      }
+
+      .tools-parent-container {
+        margin-top: 100px;
+      }
+
+      .skills-container img,
+      .tools-container img {
+        border: 2px solid white;
+        border-radius: 10px;
+        transition: 0.5s;
+        cursor: pointer;
+        background-color: white;
+      }
+
+      .skills-container img:hover,
+      .tools-container img:hover {
+        transform: scale(1.2);
+      }
+
+      /*RECENT PROJECT*/
+      #Recent-project-container {
+        margin: 80px 0px 0px 0px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 13px;
+      }
+
+      .recent-project-h2 {
+        color: red;
+      }
+
+      .recent-project-img-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 15px;
+        align-items: center;
+      }
+
+      .recent-project-img-container img {
+        object-fit: cover;
+        border-radius: 10px;
+      }
+
+      .m-q-game-container,
+      .r-p-s-game-container,
+      .g-s-container {
+        display: flex;
+        justify-content: center;
+      }
+      .calculator-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .m-q-game-container img,
+      .r-p-s-game-container img,
+      .calculator-container img,
+      .g-s-container img {
+        border: 2px solid white;
+        border-radius: 10px;
+        transition: 0.8s;
+        cursor: pointer;
+      }
+
+      .m-q-game-container img:hover,
+      .r-p-s-game-container img:hover,
+      .calculator-container img:hover,
+      .g-s-container img:hover {
+        transform: scale(1.1);
+      }
+
+      /*CONTACT*/
+      #Contact-container {
+        scroll-margin-top: 50px;
+        background: white;
+        color: black;
+        padding: 10px 0px;
+        font-family: Arial, Helvetica, sans-serif;
+        border-top: 2px solid red;
+      }
+
+      .contact-h2 {
+        text-align: center;
+        font-size: 27px;
+        color: red;
+      }
+
+      .contact-container-p {
+        text-align: center;
+        font-size: 14px;
+        margin: 0px 20px;
+      }
+
+      .socmedia-form-container {
+        display: flex;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+      }
+
+      .socmedia-p {
+        text-align: center;
+        font-weight: bold;
+        font-size: 25px;
+        color: red;
+      }
+
+      .socmedia-container {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .fb-container,
+      .telephone-container,
+      .tiktok-container,
+      .youtube-container {
+        display: flex;
+        align-items: center;
+        font-family: monospace;
+      }
+
+      .fb-container img,
+      .telephone-container img,
+      .tiktok-container img,
+      .youtube-container img {
+        margin: 0px 10px;
+        transition: 0.3s;
+        cursor: pointer;
+      }
+
+      .fb-container img:hover,
+      .telephone-container img:hover,
+      .tiktok-container img:hover,
+      .youtube-container img:hover {
+        transform: scale(1.2);
+      }
+
+      /*FORM*/
+      .form-parent-container {
+        width: 350px;
+        border: 1px solid red;
+        border-radius: 10px;
+      }
+
+      .form-p {
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 25px;
+        color: red;
+      }
+
+      .form-container {
+        display: flex;
+        flex-direction: column;
+        margin: 20px;
+        font-family: monospace;
+        font-weight: bold;
+      }
+
+      textarea {
+        height: 100px;
+        overflow-y: scroll;
+      }
+
+      label {
+        cursor: pointer;
+      }
+
+      input {
+        padding: 3px 10px;
+        font-family: monospace;
+      }
+
+      .btn-container {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .btn-container button {
+        font-weight: bold;
+        font-size: 15px;
+        padding: 7px 15px;
+        border: 1px solid none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: 0.5s;
+      }
+
+      .clearBtn {
+        background: red;
+        border: none;
+        color: white;
+      }
+
+      .clearBtn:hover {
+        background: rgb(139, 0, 0);
+      }
+
+      .submitBtn {
+        background: blue;
+        border: none;
+        color: white;
+      }
+
+      .submitBtn:hover {
+        background: rgb(0, 0, 183);
+      }
+
+      /*FOOTER*/
+      .footer-container {
+        padding: 10px 0px;
+      }
+      .footer-p-img-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0px 20px;
+      }
+
+      .footer-p {
+        color: grey;
+        font-size: 13px;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+      .footer-img-container {
+        display: flex;
+        gap: 20px;
+        cursor: pointer;
+      }
+
+      /*TABLE VIEW*/
+      @media (min-width: 481px) and (max-width: 768px) {
+        /*MAIN PROFILE*/
+        .mainProfile-container {
+          margin: 20px 10px;
+        }
+
+        .profile-H1 {
+          font-size: 20px;
+        }
+
+        .profile-img {
+          width: 140px;
+        }
+
+        .profile-info-container {
+          margin: 10px 0px;
+        }
+
+        .location-container,
+        .course-container,
+        .mail-container {
+          font-size: 11px;
+        }
+
+        /*RECENT PROJECT*/
+        .recent-project-img-container {
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 10px;
+        }
+
+        /*CONTACT*/
+        .socmedia-form-container {
+          display: flex;
+        }
+
+        .form-parent-container {
+          margin: 0px 20px;
+        }
+
+        .socmedia-container {
+          margin: 0px 80px;
+        }
+        /*Footer*/
+        .footer-p-img-container {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          margin: 0px 10px;
+        }
+
+        .footer-p {
+          font-size: 13px;
+          font-family: Arial, Helvetica, sans-serif;
+        }
+        .footer-img-container {
+          display: flex;
+          gap: 20px;
+        }
+      }
+
+      /*MOBILE VIEW*/
+      @media screen and (max-width: 480px) {
+        /*NAVIGATION*/
+        .navigation-container {
+          margin: 0px 10px;
+          padding: 0px;
+        }
+
+        nav {
+          gap: 15px;
+        }
+
+        nav a {
+          display: flex;
+          justify-content: end;
+        }
+        /*MAIN PROFILE*/
+
+        /*PROFILE*/
+        .mainProfile-container {
+          margin: 20px 15px;
+        }
+
+        .profile-img {
+          width: 130px;
+        }
+
+        .profile-img-container {
+          margin-top: 10px;
+        }
+        .profile-info-container {
+          margin: 0px;
+        }
+        .profile-H1 {
+          font-size: 17px;
+        }
+
+        .location-container,
+        .course-container,
+        .mail-container {
+          font-size: 10px;
+        }
+
+        /*CONTACT*/
+        .socmedia-form-container {
+          display: flex;
+        }
+
+        .socmedia-container {
+          display: flex;
+          flex-direction: column;
+          margin: 0px 80px;
+        }
+
+        /*Footer*/
+        .footer-p-img-container {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          margin: 0px 10px;
+        }
+
+        .footer-p {
+          font-size: 10px;
+          font-family: Arial, Helvetica, sans-serif;
+        }
+        .footer-img-container {
+          display: flex;
+          gap: 10px;
+        }
+
+        .footer-img {
+          width: 15px;
+          height: 15px;
+        }
+      }
+    </style> -->
+  </head>
+  <body>
+    <!-- NAVIGATION-->
+    <div class="parent-navigation-container">
+      <div class="navigation-container">
+        <h2 class="navigation-H2">Portfolio.</h2>
+        <nav>
+          <a class="nav-links" href="#">Home</a>
+          <a class="nav-links" href="#Skills-container">Skills</a>
+          <a class="nav-links" href="#Contact-container">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <!--MAIN CONTENT-->
+    <div id="mainContainer">
+      <div class="mainProfile-container">
+        <div id="mainProfile">
+          <div class="profile-img-container">
+            <img class="profile-img" src="my-pic-folder/endrian.jpg" />
+          </div>
+          <div class="profile-info-container">
+            <h1 class="profile-H1">Endrian Maglasang</h1>
+            <div class="location-container">
+              <img
+                class="profile-all-img"
+                src="profile-info-folder/location.png"
+                width="20px"
+                height="20px"
+                alt="Image"
+              />
+              <p class="location-p">Roxas city, capiz 5800</p>
+            </div>
+            <div class="course-container">
+              <img
+                class="profile-all-img"
+                src="profile-info-folder/books-stack-of-three.png"
+                width="20px"
+                height="20px"
+                alt="Image"
+              />
+              <p class="profile-p">Computer science student</p>
+            </div>
+            <div class="mail-container">
+              <img
+                class="profile-all-img"
+                src="profile-info-folder/mail.png"
+                alt="Image"
+                width="20px"
+                height="20px"
+              />
+              <p class="profile-p">maglasangendrian@gmail.com</p>
+            </div>
+          </div>
+        </div>
+        <!--ABOUT SECTION-->
+        <div id="About-container">
+          <div class="about-container-p">
+            <h2 class="about-h2">About</h2>
+            <p id="aboutP">
+              Hi! I'm <span class="highlights"> ENDRIAN MAGLASANG</span> a 2nd
+              year in BS
+              <span class="highlights"> Computer Science</span> student at CAPSU
+              pontevedra. I have always been passionate about technology and
+              problem-solving, which led me to pursue a degree in Computer
+              Science. Throughout my academic journey, I've gained experience in
+              programming languages like Python, Java, and C++, and have been
+              working on projects ranging from basic algorithms to building web
+              applications.<br /><br />As a beginner, one of the first things I
+              realized was how vast the field of web development is. There’s a
+              lot to learn HTML, CSS, JavaScript, and the countless frameworks
+              and libraries that accompany them. I started to see the patterns
+              and connections between these technologies. HTML became less of a
+              foreign language, and I began to understand how CSS could bring
+              life to my static web pages. JavaScript opened up a world of
+              interactivity that I had never imagined before. Though the road
+              was tough, every small victory gave me the confidence to move
+              forward. Web development is a field that is constantly evolving.
+              New technologies, libraries, and best practices emerge all the
+              time. As a beginner, this can feel intimidating, but it’s also one
+              of the most exciting aspects of web development. There’s always
+              something new to learn, and that keeps the journey fresh and
+              engaging.<br /><br />Every line of code you write is a tiny lesson
+              not just for the computer, but for future minds.When someone reads
+              your code, studies your architecture, or builds upon your open
+              source project years later, they’re learning how you thought.
+            </p>
+          </div>
+        </div>
+        <!--SKILLS SECTION-->
+        <div id="Skills-container">
+          <h2 class="skills-h2">Skills</h2>
+          <div class="skills-tools-parent-container">
+            <h4 class="skills-tech-stack-h4">Tech stack</h4>
+            <div class="skills-container">
+              <img src="skills-folder/html.png" alt="Image" width="40px" />
+              <img src="skills-folder/css.png" alt="Image" width="40px" />
+              <img src="skills-folder/js.png" alt="Image" width="40px" />
+              <img src="skills-folder/reactjs.png" alt="Image" width="40px" />
+              <img src="skills-folder/php.png" alt="Image" width="40px" />
+              <img src="skills-folder/mysql.png" alt="Image" width="40px" />
+              <img src="skills-folder/nodejs.png" alt="Image" width="40px" />
+            </div>
+            <div class="tools-parent-container">
+              <h4 class="tools-h4">Tools</h4>
+              <div class="tools-container">
+                <img src="tools-folder/git.png" alt="Image" width="40px" />
+                <img src="tools-folder/github.png" alt="Image" width="40px" />
+                <img src="tools-folder/termux.png" alt="Image" width="40px" />
+                <img src="tools-folder/vscode.png" alt="Image" width="40px" />
+                <img src="tools-folder/spck.jpg" alt="Image" width="40px" />
+                <img src="tools-folder/acode.png" alt="Image" width="40px" />
+                <img src="tools-folder/trebedit.png" alt="Image" width="40px" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--RECENT PROJECT-->
+        <div id="Recent-project-container">
+          <h2 class="recent-project-h2">Recent project</h2>
+          <div class="recent-project-img-container">
+            <div class="m-q-game-container">
+              <img
+                src="recent-project-folder/math-quiz-game.jpg"
+                alt="Image"
+                width="200px"
+              />
+            </div>
+            <div class="r-p-s-game-container">
+              <img
+                src="recent-project-folder/rock-paper-scissor-game.jpg"
+                alt="Image"
+                width="200px"
+              />
+            </div>
+            <div class="calculator-container">
+              <img
+                src="recent-project-folder/calculator.jpg"
+                alt="Image"
+                width="200px"
+                height="300px"
+              />
+            </div>
+            <div class="g-s-container">
+              <img
+                src="recent-project-folder/grading-system.jpg"
+                alt="Image"
+                width="200px"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--CONTACT SECTION-->
+    <div id="Contact-container">
+      <h2 class="contact-h2">Contact us</h2>
+      <div class="contact-container-p">
+        <p class="contact-p">
+          I'm a beginner who is passionate about learning, improving my skills,
+          and gaining new experiences. I'm open to opportunities,
+          collaborations, and projects where I can grow and contribute. If you'd
+          like to work with me or simply connect, feel free to reach out
+          anytime. I'd love to hear from you.
+        </p>
+      </div>
+      <div class="socmedia-form-container">
+        <div class="socmedia-parent-container">
+          <p class="socmedia-p">Social media account</p>
+          <div class="socmedia-container">
+            <div class="fb-container">
+              <a
+                href="https://www.facebook.com/endrian.maglasang.2025"
+                target="_blank"
+                ><img
+                  src="contact-img-folder/facebook.png"
+                  alt="Image"
+                  width="20px"
+                  height="20px"
+                  title="Facebook"
+              /></a>
+              <p>Endrian Maglasang</p>
+            </div>
+            <div class="telephone-container">
+              <img
+                src="contact-img-folder/telephone.png"
+                alt="Image"
+                width="20px"
+                height="20px"
+                title="Telephone"
+              />
+              <p>+63 <span>94 6984 3388</span></p>
+            </div>
+            <div class="tiktok-container">
+              <a href="https://www.tiktok.com/@endrianmaglasang" target="_blank"
+                ><img
+                  src="contact-img-folder/tik-tok.png"
+                  alt="Image"
+                  width="20px"
+                  height="20px"
+                  title="Tiktok"
+              /></a>
+              <p>@endrianmaglasang</p>
+            </div>
+            <div class="youtube-container">
+              <img
+                src="contact-img-folder/youtube.png"
+                alt="Image"
+                width="20px"
+                height="20px"
+                title="Youtube"
+              />
+              <p>Dran maglasang</p>
+            </div>
+          </div>
+        </div>
+        <div class="form-parent-container">
+          <p class="form-p">Fill up this form</p>
+          <div class="form-container">
+            <label for="firstname">Firstname</label>
+            <input type="text" id="firstname" placeholder="Endrian" /><br />
+            <label for="lastname">Lastname</label>
+            <input type="text" id="lastname" placeholder="Maglasang" /><br />
+            <label for="gmail">Gmail</label>
+            <input
+              type="email"
+              placeholder="example@gmail.com"
+              id="gmail"
+              required
+            /><br />
+            <textarea placeholder="Your message!"></textarea><br />
+            <div class="btn-container">
+              <button class="clearBtn" id="clearButton" onclick="clearForm()">
+                Clear
+              </button>
+              <button
+                class="submitBtn"
+                id="submitButton"
+                onclick="submitForm()"
+              >
+                Submit
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <hr />
+    <div class="footer-container">
+      <div class="footer-p-img-container">
+        <div class="footer-p-container">
+          <p class="footer-p">© 2026 Endrian Maglasang. All rights reserved.</p>
+        </div>
+        <div class="footer-img-container">
+          <img
+            class="footer-img"
+            src="contact-img-folder/facebook.png"
+            alt="Image"
+            width="20px"
+            title="Facebook"
+          />
+          <img
+            class="footer-img"
+            src="contact-img-folder/tik-tok.png"
+            alt="Image"
+            width="20px"
+            height="20px"
+            title="Tiktok"
+          />
+          <img
+            class="footer-img"
+            src="contact-img-folder/youtube.png"
+            alt="Image"
+            width="20px"
+            height="20px"
+            title="Youtube"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+  <!--   <script>
+    const clearbtn = document.querySelector("#clearButton");
+    const submitBtn = document.querySelector("#submitButton");
+
+    function clearForm() {
+      document.querySelectorAll("input, textarea").forEach((input) => {
+        input.value = "";
+      });
+    }
+
+    function submitForm() {
+      if (submitButton) {
+        alert("Form submitted!");
+        clearForm();
+      }
+    }
+  </script> -->
+</html>
